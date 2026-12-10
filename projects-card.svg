@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" role="img" aria-label="Featured Projects">
+  <defs>
+    <clipPath id="proj-clip"><rect width="680" height="250" rx="16" ry="16" /></clipPath>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .w1 { animation: dl 12s linear infinite; }
+      .w2 { animation: dr 16s linear infinite; }
+      @keyframes dl { 0% { transform: translateX(0); } 100% { transform: translateX(-340px); } }
+      @keyframes dr { 0% { transform: translateX(-340px); } 100% { transform: translateX(0); } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#proj-clip)">
+    <rect width="680" height="250" fill="#ffffff" />
+    <g fill="none" stroke-linecap="round">
+      <path class="w1" stroke="#3b82f6" stroke-opacity="0.18" stroke-width="1.8" d="M 0 190 Q 85 150, 170 190 T 340 190 T 510 190 T 680 190 T 850 190 T 1020 190" />
+      <path class="w2" stroke="#6366f1" stroke-opacity="0.14" stroke-width="1.5" d="M 0 210 Q 85 240, 170 210 T 340 210 T 510 210 T 680 210 T 850 210 T 1020 210" />
+    </g>
+
+    
+    <g transform="translate(20, 22)">
+      <rect width="310" height="206" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#e2e8f0" stroke-width="1.5" />
+      <circle cx="22" cy="24" r="4" fill="#3b82f6" />
+      <text x="34" y="29" class="f" font-size="13" font-weight="600" fill="#64748b">Zettask</text>
+      <text x="20" y="62" class="f" font-size="19" font-weight="700" fill="#0f172a">Zettask</text>
+      <text x="20" y="88" class="f" font-size="13" fill="#475569">A fast, calm, and offline-first</text>
+      <text x="20" y="106" class="f" font-size="13" fill="#475569">minimalist to-do list for Android.</text>
+
+      <rect x="20" y="128" width="58" height="22" rx="11" fill="#eff6ff" stroke="#bfdbfe" />
+      <text x="49" y="143" class="f" font-size="11" font-weight="600" fill="#1d4ed8" text-anchor="middle">flutter</text>
+      <rect x="86" y="128" width="58" height="22" rx="11" fill="#f8fafc" stroke="#cbd5e1" />
+      <text x="115" y="143" class="f" font-size="11" font-weight="600" fill="#334155" text-anchor="middle">android</text>
+
+      <text x="20" y="184" class="f" font-size="12" fill="#64748b">★ 0  ·  Dart 97%</text>
+    </g>
+
+    
+    <g transform="translate(350, 22)">
+      <rect width="310" height="206" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#e2e8f0" stroke-width="1.5" />
+      <circle cx="22" cy="24" r="4" fill="#ff5733" />
+      <text x="34" y="29" class="f" font-size="13" font-weight="600" fill="#64748b">Zetheron.github.io</text>
+      <text x="20" y="62" class="f" font-size="19" font-weight="700" fill="#0f172a">Zetheron.github.io</text>
+      <text x="20" y="88" class="f" font-size="13" fill="#475569">Official portfolio &amp; landing page</text>
+      <text x="20" y="106" class="f" font-size="13" fill="#475569">for Zetheron — Web &amp; Mobile Dev.</text>
+
+      <rect x="20" y="128" width="52" height="22" rx="11" fill="#fff7ed" stroke="#fed7aa" />
+      <text x="46" y="143" class="f" font-size="11" font-weight="600" fill="#c2410c" text-anchor="middle">html</text>
+      <rect x="80" y="128" width="46" height="22" rx="11" fill="#f8fafc" stroke="#cbd5e1" />
+      <text x="103" y="143" class="f" font-size="11" font-weight="600" fill="#334155" text-anchor="middle">css</text>
+      <rect x="134" y="128" width="40" height="22" rx="11" fill="#f8fafc" stroke="#cbd5e1" />
+      <text x="154" y="143" class="f" font-size="11" font-weight="600" fill="#334155" text-anchor="middle">js</text>
+
+      <text x="20" y="184" class="f" font-size="12" fill="#64748b">★ 0  ·  Zero-Framework</text>
+    </g>
+
+    <rect x="1" y="1" width="678" height="248" rx="15" ry="15" fill="none" stroke="#e2e8f0" stroke-width="2" />
+  </g>
+</svg>
