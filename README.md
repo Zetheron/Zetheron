@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./wave-banner.svg" width="100%" alt="Zetheron — Independent Mobile &amp; Web Developer" />
+  <img src="https://raw.githubusercontent.com/Zetheron/Zetheron/main/wave-banner.svg?v=2" width="100%" alt="Zetheron — Independent Mobile &amp; Web Developer" />
 
   <br /><br />
 
