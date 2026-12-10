@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" role="img" aria-label="Language Stack">
+  <defs>
+    <clipPath id="stk-clip"><rect width="1200" height="176" rx="16" ry="16" /></clipPath>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .w1 { animation: dl 13s linear infinite; }
+      .w2 { animation: dr 17s linear infinite; }
+      @keyframes dl { 0% { transform: translateX(0); } 100% { transform: translateX(-600px); } }
+      @keyframes dr { 0% { transform: translateX(-600px); } 100% { transform: translateX(0); } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#stk-clip)">
+    <rect width="1200" height="176" fill="#ffffff" />
+    <g fill="none" stroke-linecap="round">
+      <path class="w1" stroke="#6366f1" stroke-opacity="0.16" stroke-width="1.8" d="M 0 128 Q 150 93, 300 128 T 600 128 T 900 128 T 1200 128 T 1500 128 T 1800 128" />
+      <path class="w2" stroke="#3b82f6" stroke-opacity="0.16" stroke-width="1.6" d="M 0 146 Q 150 172, 300 146 T 600 146 T 900 146 T 1200 146 T 1500 146 T 1800 146" />
+    </g>
+
+    <text x="36" y="48" class="f" font-size="22" font-weight="800" fill="#0f172a">Language &amp; Tech Stack</text>
+
+    
+    <g transform="translate(36, 72)">
+      <rect x="0" y="0" width="1128" height="14" rx="7" fill="#f1f5f9" />
+      <rect x="0" y="0" width="670" height="14" rx="7" fill="#3b82f6" />
+      <rect x="676" y="0" width="246" height="14" rx="4" fill="#6366f1" />
+      <rect x="928" y="0" width="200" height="14" rx="7" fill="#ff5733" />
+    </g>
+
+    
+    <g transform="translate(36, 126)" class="f" font-size="14" font-weight="600" fill="#334155">
+      <circle cx="8" cy="-5" r="6" fill="#3b82f6" />
+      <text x="22" y="0">Dart / Flutter  <tspan fill="#64748b" font-weight="500">60%</tspan></text>
+
+      <circle cx="248" cy="-5" r="6" fill="#6366f1" />
+      <text x="262" y="0">HTML &amp; Modern CSS  <tspan fill="#64748b" font-weight="500">22%</tspan></text>
+
+      <circle cx="516" cy="-5" r="6" fill="#ff5733" />
+      <text x="530" y="0">JavaScript  <tspan fill="#64748b" font-weight="500">18%</tspan></text>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="174" rx="15" ry="15" fill="none" stroke="#e2e8f0" stroke-width="2" />
+  </g>
+</svg>
