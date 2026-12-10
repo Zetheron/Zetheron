@@ -1,35 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Zetheron animated wave banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Zetheron — Independent Mobile and Web Developer">
   <defs>
-    <clipPath id="rounded">
-      <rect width="1200" height="240" rx="16" ry="16" />
+    <clipPath id="hero-clip">
+      <rect width="1200" height="260" rx="16" ry="16" />
     </clipPath>
     <style>
-      .wave-1 { animation: drift-left 9s linear infinite; }
-      .wave-2 { animation: drift-right 13s linear infinite; }
-      .wave-3 { animation: drift-left 16s linear infinite; }
-      .wave-4 { animation: drift-right 11s linear infinite; }
-
-      @keyframes drift-left {
-        0% { transform: translateX(0); }
-        100% { transform: translateX(-600px); }
-      }
-      @keyframes drift-right {
-        0% { transform: translateX(-600px); }
-        100% { transform: translateX(0); }
-      }
+      .f { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .w1 { animation: dl 10s linear infinite; }
+      .w2 { animation: dr 14s linear infinite; }
+      .w3 { animation: dl 18s linear infinite; }
+      @keyframes dl { 0% { transform: translateX(0); } 100% { transform: translateX(-600px); } }
+      @keyframes dr { 0% { transform: translateX(-600px); } 100% { transform: translateX(0); } }
     </style>
   </defs>
 
-  <g clip-path="url(#rounded)">
-    
-    <rect width="1200" height="240" fill="#ffffff" />
+  <g clip-path="url(#hero-clip)">
+    <rect width="1200" height="260" fill="#ffffff" />
 
     
     <g fill="none" stroke-linecap="round">
-      <path class="wave-1" stroke="#3b82f6" stroke-opacity="0.35" stroke-width="2" d="M 0 125 Q 150 65, 300 125 T 600 125 T 900 125 T 1200 125 T 1500 125 T 1800 125" />
-      <path class="wave-2" stroke="#6366f1" stroke-opacity="0.28" stroke-width="1.8" d="M 0 135 Q 150 85, 300 135 T 600 135 T 900 135 T 1200 135 T 1500 135 T 1800 135" />
-      <path class="wave-3" stroke="#ff5733" stroke-opacity="0.22" stroke-width="1.6" d="M 0 112 Q 150 158, 300 112 T 600 112 T 900 112 T 1200 112 T 1500 112 T 1800 112" />
-      <path class="wave-4" stroke="#7aa2f7" stroke-opacity="0.25" stroke-width="1.4" d="M 0 120 Q 150 165, 300 120 T 600 120 T 900 120 T 1200 120 T 1500 120 T 1800 120" />
+      <path class="w1" stroke="#3b82f6" stroke-opacity="0.22" stroke-width="2" d="M 0 150 Q 150 95, 300 150 T 600 150 T 900 150 T 1200 150 T 1500 150 T 1800 150" />
+      <path class="w2" stroke="#6366f1" stroke-opacity="0.18" stroke-width="1.8" d="M 0 175 Q 150 125, 300 175 T 600 175 T 900 175 T 1200 175 T 1500 175 T 1800 175" />
+      <path class="w3" stroke="#ff5733" stroke-opacity="0.16" stroke-width="1.5" d="M 0 130 Q 150 185, 300 130 T 600 130 T 900 130 T 1200 130 T 1500 130 T 1800 130" />
     </g>
+
+    
+    <rect x="548" y="32" width="104" height="26" rx="13" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2" />
+    <text x="600" y="49" class="f" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">@Zetheron</text>
+
+    
+    <text x="600" y="106" class="f" font-size="44" font-weight="800" fill="#0f172a" letter-spacing="-0.8" text-anchor="middle">Zetheron</text>
+    <text x="600" y="140" class="f" font-size="19" font-weight="600" fill="#334155" text-anchor="middle">Independent Mobile &amp; Web Developer</text>
+    <text x="600" y="168" class="f" font-size="14" fill="#64748b" text-anchor="middle">Jakarta, Indonesia  ·  zetheron.github.io  ·  Building Zettask</text>
+
+    
+    <g transform="translate(379, 192)" class="f" font-size="12" font-weight="600">
+      <rect x="0" y="0" width="72" height="28" rx="14" fill="#eff6ff" stroke="#bfdbfe" />
+      <text x="36" y="18" fill="#1d4ed8" text-anchor="middle">Flutter</text>
+
+      <rect x="82" y="0" width="58" height="28" rx="14" fill="#eff6ff" stroke="#bfdbfe" />
+      <text x="111" y="18" fill="#1d4ed8" text-anchor="middle">Dart</text>
+
+      <rect x="150" y="0" width="94" height="28" rx="14" fill="#f8fafc" stroke="#cbd5e1" />
+      <text x="197" y="18" fill="#334155" text-anchor="middle">HTML / CSS</text>
+
+      <rect x="254" y="0" width="90" height="28" rx="14" fill="#f8fafc" stroke="#cbd5e1" />
+      <text x="299" y="18" fill="#334155" text-anchor="middle">JavaScript</text>
+
+      <rect x="354" y="0" width="88" height="28" rx="14" fill="#fff7ed" stroke="#fed7aa" />
+      <text x="398" y="18" fill="#c2410c" text-anchor="middle">Material 3</text>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="258" rx="15" ry="15" fill="none" stroke="#e2e8f0" stroke-width="2" />
   </g>
 </svg>
