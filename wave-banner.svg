@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Zetheron animated wave banner">
+  <defs>
+    <clipPath id="rounded">
+      <rect width="1200" height="240" rx="16" ry="16" />
+    </clipPath>
+    <style>
+      .wave-1 { animation: drift-left 9s linear infinite; }
+      .wave-2 { animation: drift-right 13s linear infinite; }
+      .wave-3 { animation: drift-left 16s linear infinite; }
+      .wave-4 { animation: drift-right 11s linear infinite; }
+
+      @keyframes drift-left {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-600px); }
+      }
+      @keyframes drift-right {
+        0% { transform: translateX(-600px); }
+        100% { transform: translateX(0); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    
+    <rect width="1200" height="240" fill="#ffffff" />
+
+    
+    <g fill="none" stroke-linecap="round">
+      <path class="wave-1" stroke="#3b82f6" stroke-opacity="0.35" stroke-width="2" d="M 0 125 Q 150 65, 300 125 T 600 125 T 900 125 T 1200 125 T 1500 125 T 1800 125" />
+      <path class="wave-2" stroke="#6366f1" stroke-opacity="0.28" stroke-width="1.8" d="M 0 135 Q 150 85, 300 135 T 600 135 T 900 135 T 1200 135 T 1500 135 T 1800 135" />
+      <path class="wave-3" stroke="#ff5733" stroke-opacity="0.22" stroke-width="1.6" d="M 0 112 Q 150 158, 300 112 T 600 112 T 900 112 T 1200 112 T 1500 112 T 1800 112" />
+      <path class="wave-4" stroke="#7aa2f7" stroke-opacity="0.25" stroke-width="1.4" d="M 0 120 Q 150 165, 300 120 T 600 120 T 900 120 T 1200 120 T 1500 120 T 1800 120" />
+    </g>
+  </g>
+</svg>
